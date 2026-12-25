@@ -15,15 +15,23 @@ For my Raytheon-sponsored capstone, I worked on Pixhawk integration and an OpenC
 | [AgentFence](https://github.com/ryannguyen14-04/agentfence) | Compare permissions for three roles and inspect the SQLite audit log. |
 | [Robot balance control](https://github.com/ryannguyen14-04/robot-balance-control) | Change the damping gain and measure how quickly tilt settles after a push. |
 | [Bubble tea POS](https://github.com/ryannguyen14-04/bubble-tea-pos) | Place a demo order and verify that the total uses integer cents. |
-| [Interactive IT lab](https://ryannguyen14-04.github.io/#lab) | Prioritize sample events, adjust latency thresholds and assign equipment. |
+| [IT operations lab](https://github.com/ryannguyen14-04/it-operations-lab) | [Try the demo](https://ryannguyen14-04.github.io/#lab) or run the PostgreSQL checkout race and Grafana dashboard locally. |
 
 ## Skills and certification
 
 **CompTIA Security+** · Python · C++ · JavaScript · SQL · Linux · Wireshark · OpenCV · Pixhawk
 
+[![AgentFence checks](https://github.com/ryannguyen14-04/agentfence/actions/workflows/checks.yml/badge.svg)](https://github.com/ryannguyen14-04/agentfence/actions)
+[![Operations integration](https://github.com/ryannguyen14-04/it-operations-lab/actions/workflows/checks.yml/badge.svg)](https://github.com/ryannguyen14-04/it-operations-lab/actions)
+
 ## Project timeline
 
 These standalone demos revisit earlier projects. Months refer to project milestones. GitHub records when the demos were published.
+
+### December 2026
+
+- [IT operations lab](https://github.com/ryannguyen14-04/it-operations-lab) · React, Node.js, PostgreSQL, Prometheus and Grafana  
+  Test simultaneous equipment assignments and inspect synthetic alerts alongside network metrics.
 
 ### November 2026
 
