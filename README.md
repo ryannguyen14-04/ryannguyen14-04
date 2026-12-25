@@ -1,16 +1,25 @@
-# Ryan Nguyen
+![Ryan Nguyen · Computer Engineering](header.svg)
 
-Computer Engineering at Texas A&M University · CompTIA Security+
+[Portfolio](https://ryannguyen14-04.github.io/) · [Printable résumé](https://ryannguyen14-04.github.io/#resume) · [LinkedIn](https://www.linkedin.com/in/ryannguyentamu/) · [Email](mailto:ryannguyen0903@gmail.com)
 
-I’m interested in how systems behave when something goes wrong. In my Raytheon-sponsored UAV capstone, I worked on flight controller integration and used OpenCV and Intel RealSense depth data to locate colored dice. Testing across angles and distances helped me isolate detection errors.
+## About me
 
-I’m looking for early-career roles in cybersecurity, IT and systems engineering. [Connect on LinkedIn](https://www.linkedin.com/in/ryannguyentamu/)
+I'm a Computer Engineering student at Texas A&M University, based in Houston. I'm looking for early-career roles in cybersecurity, IT and systems engineering.
 
-## Where to start
+For my Raytheon-sponsored capstone, I worked on Pixhawk integration and an OpenCV pipeline to locate colored dice. When black faces registered as blue, I adjusted the color thresholds and tested detection at different angles and distances. [Read the case study](https://ryannguyen14-04.github.io/#work).
 
-- [AgentFence](https://github.com/ryannguyen14-04/agentfence) shows how a permissions check can stop an unauthorized action and leave an audit trail.
-- [Balancing robot](https://github.com/ryannguyen14-04/robot-balance-control) shows how a controller responds to a sudden push.
-- [Bubble tea POS](https://github.com/ryannguyen14-04/bubble-tea-pos) connects a browser form to a small SQLite order history.
+## Featured work
+
+| Project | What to try |
+|---|---|
+| [AgentFence](https://github.com/ryannguyen14-04/agentfence) | Compare permissions for three roles and inspect the SQLite audit log. |
+| [Robot balance control](https://github.com/ryannguyen14-04/robot-balance-control) | Change the damping gain and measure how quickly tilt settles after a push. |
+| [Bubble tea POS](https://github.com/ryannguyen14-04/bubble-tea-pos) | Place a demo order and verify that the total uses integer cents. |
+| [Interactive IT lab](https://ryannguyen14-04.github.io/#lab) | Prioritize sample events, adjust latency thresholds and assign equipment. |
+
+## Skills and certification
+
+**CompTIA Security+** · Python · C++ · JavaScript · SQL · Linux · Wireshark · OpenCV · Pixhawk
 
 ## Project timeline
 
